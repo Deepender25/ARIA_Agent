@@ -1,0 +1,5 @@
+google-generativeai
+pyautogui
+python-telegram-bot
+python-dotenv
+pillow
